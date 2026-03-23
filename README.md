@@ -124,7 +124,3 @@ These should stay in the repo:
 - `package-lock.json`
 - `render.yaml`
 - `.nvmrc`
-
-## Credits
-
-This repo started from a 3D portfolio template and has been customized for Raj Patel's content, deployment flow, and environment setup.
